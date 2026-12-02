@@ -1648,7 +1648,7 @@ button:disabled {
     }
 
     .food-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .food-image {
@@ -1700,7 +1700,7 @@ button:disabled {
     }
 
     .hero-content h1 {
-        font-size: 39px;
+        font-size: clamp(32px, 10vw, 39px);
     }
 
     .hero-image-wrapper {
@@ -1829,6 +1829,35 @@ button:disabled {
 }
 
 
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .navbar-actions {
+        gap: 8px;
+    }
+
+    .nav-order-button {
+        padding: 8px 11px;
+        font-size: 10px;
+    }
+
+    .cart-link {
+        font-size: 11px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+}
 
 /* =========================================
    DINEORA - MOBILE FOOD MENU

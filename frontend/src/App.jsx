@@ -13,6 +13,7 @@ import './App.css'
 
 import { CartProvider, useCart } from './CartContext'
 import { AuthProvider, useAuth } from './AuthContext'
+import { getFoodImage } from './foodImages'
 
 import CheckoutPage from './CheckoutPage'
 import LoginPage from './LoginPage'
@@ -35,6 +36,12 @@ function getImageUrl(image) {
   return image.startsWith('http')
     ? image
     : `${API_URL}${image}`
+}
+
+// Prefer the bundled photo that matches the dish name, then fall back
+// to the image URL returned by the backend.
+function getFoodCardImage(item) {
+  return getFoodImage(item?.name) || getImageUrl(item?.image)
 }
 
 // =====================================
@@ -529,9 +536,9 @@ function MenuPage() {
           {filteredFoods.map(food => (
             <article className="food-card" key={food.id}>
 
-              {food.image ? (
+              {getFoodCardImage(food) ? (
                 <img
-                  src={getImageUrl(food.image)}
+                  src={getFoodCardImage(food)}
                   alt={food.name}
                   className="food-image"
                 />
@@ -643,10 +650,10 @@ function CartPage() {
             {cartItems.map(item => (
               <div className="cart-item" key={item.id}>
 
-                {item.image ? (
+                {getFoodCardImage(item) ? (
                   <img
                     className="cart-item-image"
-                    src={getImageUrl(item.image)}
+                    src={getFoodCardImage(item)}
                     alt={item.name}
                   />
                 ) : (

@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from 'react'
+import { getFoodImage } from './foodImages'
 
 const API_BASE = 'http://127.0.0.1:8000'
 const MENU_API = `${API_BASE}/api/menu/`
@@ -537,8 +538,11 @@ export default function AdminFoodManagement() {
             {filteredFoods.map((food) => (
               <article className="admin-food-card" key={food.id}>
 
-                {food.image ? (
-                  <img src={getImageUrl(food.image)} alt={food.name} />
+                {getFoodImage(food.name) || food.image ? (
+                  <img
+                    src={getFoodImage(food.name) || getImageUrl(food.image)}
+                    alt={food.name}
+                  />
                 ) : (
                   <div className="admin-food-no-image">
                     No Image

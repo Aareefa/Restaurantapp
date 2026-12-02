@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import { useCart } from './CartContext'
+import { getFoodImage } from './foodImages'
 import './MenuPage.css'
 
 const API_BASE = 'http://127.0.0.1:8000'
@@ -113,9 +114,9 @@ function MenuPage() {
                 <div className="food-grid">
                     {filteredFoods.map((food) => (
                         <div className="food-card" key={food.id}>
-                            {food.image ? (
+                            {getFoodImage(food.name) || food.image ? (
                                 <img
-                                    src={getImageUrl(food.image)}
+                                    src={getFoodImage(food.name) || getImageUrl(food.image)}
                                     alt={food.name}
                                     className="food-image"
                                 />

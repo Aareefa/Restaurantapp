@@ -10,6 +10,7 @@
     background: #080d19;
     color: #ffffff;
     box-sizing: border-box;
+    font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
 }
 
 /* MENU HEADING */
@@ -27,6 +28,8 @@
 }
 
 .menu-heading h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
     font-size: 42px;
     margin: 12px 0;
     color: #ffffff;

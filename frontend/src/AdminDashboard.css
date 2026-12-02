@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
 
 * {
   box-sizing: border-box;
@@ -8,7 +9,7 @@
   display: flex;
   background: #0b1020;
   color: #f5f5f5;
-  font-family: Arial, sans-serif;
+  font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
 }
 
 /* 
@@ -28,8 +29,9 @@
 
 .admin-sidebar-brand {
   color: #ffffff;
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: 25px;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 2px;
   margin-bottom: 45px;
 }
@@ -115,6 +117,8 @@
 }
 
 .admin-dashboard-header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   font-size: 30px;
   margin: 12px 0 8px;
   color: #ffffff;
@@ -181,6 +185,8 @@
 }
 
 .admin-welcome-card h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   font-size: 27px;
   margin: 15px 0 10px;
   color: #ffffff;
@@ -203,6 +209,8 @@
 }
 
 .admin-dashboard-section > h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   font-size: 20px;
   color: #ffffff;
   margin-bottom: 20px;
@@ -341,6 +349,8 @@
 .admin-food-heading h2,
 .admin-food-form-section h3,
 .admin-food-list-section h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   color: #f3c66a;
   margin-bottom: 8px;
 }
@@ -531,6 +541,8 @@
 }
 
 .admin-food-card-details h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   color: #fff;
   font-size: 17px;
   margin: 0;
@@ -666,6 +678,8 @@
 }
 
 .admin-orders-heading h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
   color: #f3c66a;
   margin-bottom: 8px;
   font-size: 22px;
@@ -1366,6 +1380,21 @@
 }
 
 /* Very Small Phones */
+@media (max-width: 480px) {
+  .admin-food-list {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-food-card > img,
+  .admin-food-no-image {
+    height: 160px;
+  }
+
+  .admin-orders-table {
+    min-width: 900px;
+  }
+}
+
 @media (max-width: 380px) {
   .admin-dashboard-main {
     padding: 16px 10px;
