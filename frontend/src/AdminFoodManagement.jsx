@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from 'react'
 import { getFoodImage } from './foodImages'
+import { API_BASE } from './api'
 
-const API_BASE = 'http://127.0.0.1:8000'
 const MENU_API = `${API_BASE}/api/menu/`
 
 export default function AdminFoodManagement() {

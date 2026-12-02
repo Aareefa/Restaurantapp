@@ -25,5 +25,8 @@ function normalizeName(name) {
 }
 
 export function getFoodImage(name) {
-  return FOOD_IMAGES[normalizeName(name)] || ''
+  const path = FOOD_IMAGES[normalizeName(name)]
+  if (!path) return ''
+  const base = import.meta.env.BASE_URL || '/'
+  return `${base}${path.replace(/^\//, '')}`
 }

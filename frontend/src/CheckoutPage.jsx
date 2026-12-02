@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useCart } from './CartContext'
+import { apiUrl } from './api'
 import './App.css'
 
 function CheckoutPage() {
@@ -69,7 +70,7 @@ function CheckoutPage() {
             setLoading(true)
 
             const response = await fetch(
-                'https://dineora-backend-drui.onrender.com/api/orders/create/',
+                apiUrl('/api/orders/create/'),
                 {
                     method: 'POST',
                     headers: {

@@ -2,6 +2,7 @@
 import { useState, useRef } from 'react'
 import { useLocation, useNavigate, Link } from 'react-router-dom'
 import { useAuth } from './AuthContext'
+import { apiUrl } from './api'
 import './AuthPages.css'
 
 function OTPVerification() {
@@ -84,7 +85,7 @@ function OTPVerification() {
 
     try {
       const response = await fetch(
-        'https://dineora-backend-drui.onrender.com/api/accounts/verify-otp/',
+        apiUrl('/api/accounts/verify-otp/'),
         {
           method: 'POST',
           headers: {

@@ -2,12 +2,13 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import AdminFoodManagement from './AdminFoodManagement'
+import { API_BASE } from './api'
 import './AdminDashboard.css'
 
-const API_URL = 'http://127.0.0.1:8000/api/accounts/admin/'
-const ORDERS_API = 'http://127.0.0.1:8000/api/orders/admin/'
-const REPORTS_API = 'http://127.0.0.1:8000/api/orders/admin/reports/'
-const CUSTOMERS_API = 'http://127.0.0.1:8000/api/accounts/admin/customers/'
+const API_URL = `${API_BASE}/api/accounts/admin/`
+const ORDERS_API = `${API_BASE}/api/orders/admin/`
+const REPORTS_API = `${API_BASE}/api/orders/admin/reports/`
+const CUSTOMERS_API = `${API_BASE}/api/accounts/admin/customers/`
 
 const ORDER_STATUSES = [
   'PENDING',

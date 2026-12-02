@@ -2,9 +2,8 @@
 import { useEffect, useState } from 'react'
 import { useCart } from './CartContext'
 import { getFoodImage } from './foodImages'
+import { API_BASE } from './api'
 import './MenuPage.css'
-
-const API_BASE = 'http://127.0.0.1:8000'
 
 function MenuPage() {
     const [foods, setFoods] = useState([])

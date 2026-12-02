@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { apiUrl } from './api'
 import './AuthPages.css'
 
 function LoginPage() {
@@ -26,7 +27,7 @@ function LoginPage() {
 
         try {
             const response = await fetch(
-                'https://dineora-backend-drui.onrender.com/api/accounts/send-otp/',
+                apiUrl('/api/accounts/send-otp/'),
                 {
                     method: 'POST',
                     headers: {
